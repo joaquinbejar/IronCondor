@@ -1,5 +1,5 @@
 {
-  "code_version": "0.10.0",
+  "code_version": "0.10.1",
   "config": {
     "data_source": {
       "kind": "parquet",
@@ -43,7 +43,7 @@
     "path": "short_strangle.parquet",
     "sha256": ""
   },
-  "lockfile_sha256": "f4c56feec9c5a68632b8d6e74ffe425240c0d12c6cf5844b711a9dfefe62957c",
+  "lockfile_sha256": "225507f7000bc0214f8abc7c24ebffc50878286f6cfa811e1a5c01933e1968c2",
   "metrics": {
     "capital_utilization": {
       "avg_capital_used": "0",
@@ -153,7 +153,7 @@
     "greeks_attribution": 8,
     "positions": 16
   },
-  "run_id": "292d657b0dd3c010412a341395e7645d51da452785a34a372c715755cb12cd78",
+  "run_id": "cd7f579362c2648e181d2d61fd274f5f0e4fe72565cc90fabd24e68b66cbd746",
   "schema": "ironcondor.bundle.v1",
   "seed": 42,
   "strategy": {
