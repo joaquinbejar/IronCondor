@@ -18,4 +18,8 @@
 # To add an ignore: cite the RUSTSEC id, prove the affected code is not
 # compiled into the crate / wheel / tests (the `cargo tree -i` line), name the
 # upstream condition that retires it, and mirror the entry in deny.toml.
-ignore = []
+ignore = [
+    # chrono 0.4.x unmaintained (no CVE, all versions affected). Pulled by arrow,
+    # parquet, optionstratlib, and expiration_date. Mirrored in deny.toml.
+    "RUSTSEC-2026-0543",
+]

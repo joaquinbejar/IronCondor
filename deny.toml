@@ -25,7 +25,9 @@ yanked = "deny"
 # prints nothing). cargo-deny resolves the ACTUAL graph, so an ignore for an
 # absent crate is itself a warning (`advisory-not-detected`); keep this list
 # empty until a real, documented exception exists.
-ignore = []
+ignore = [
+    { id = "RUSTSEC-2026-0543", reason = "chrono 0.4.x unmaintained (no CVE, all versions affected). Pulled transitively by arrow, parquet, optionstratlib, and expiration_date with no safe upgrade available; re-evaluate when upstream crates migrate to jiff/time." },
+]
 
 # ---------------------------------------------------------------------------
 # Licences — explicit permissive allow-list (SPDX). No blanket allow.

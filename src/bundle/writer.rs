@@ -1419,7 +1419,7 @@ mod tests {
     /// a golden re-bless is: lockfile-driven, identity-only proof, recorded in
     /// [`docs/SEMVER.md`](../../../docs/SEMVER.md) and the changelog.
     const PINNED_FIXTURE_SHA256: &str =
-        "3c89045694ba25260157a69e959495f1e093a6e8b460070a3ebdfcbfe7eccecf";
+        "92c8b445c6d20e8bed4e430c6ac9416ad29cf2005585951ff0a5e5dd0d929582";
 
     /// Rows in the pinned-settings fixture.
     ///

@@ -44,7 +44,7 @@
     "path": "conformance_condor.parquet",
     "sha256": ""
   },
-  "lockfile_sha256": "682b17429ea60f8ef883aadbe17a344211132f0ab99fb45cfed16abf6a190b64",
+  "lockfile_sha256": "f4c56feec9c5a68632b8d6e74ffe425240c0d12c6cf5844b711a9dfefe62957c",
   "metrics": {
     "capital_utilization": {
       "avg_capital_used": "0",
@@ -154,7 +154,7 @@
     "greeks_attribution": 5,
     "positions": 18
   },
-  "run_id": "8b86c5b10466364f157d6acd6132608b120b580be2bc80a6b6ba491ca1d1ee04",
+  "run_id": "3239be7fd2b3a601b895563e888d1f49f50b04c2948ace8609a4082bbddb56f5",
   "schema": "ironcondor.bundle.v1",
   "seed": 7,
   "strategy": {
