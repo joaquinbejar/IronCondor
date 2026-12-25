@@ -1344,7 +1344,7 @@ checksum = "007d6e6b91097094791302ccc6cd0588e0700ddac5c6829035bcd71eff4dc433"
 
 [[package]]
 name = "ironcondor"
-version = "0.10.0"
+version = "0.10.1"
 dependencies = [
  "arrow",
  "chrono",

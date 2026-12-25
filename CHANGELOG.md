@@ -8,6 +8,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.10.1] - 2026-12-25
+
+### Security
+
+- Updated `Cargo.lock` to resolve `webpki-root-certs` (RUSTSEC-2026-0383), `arrow`/`parquet` 60.2.0 (RUSTSEC-2026-0442/0595), and other security/yanked advisories; updated `deny.toml` and `.cargo/audit.toml` for unmaintained `chrono` and refreshed golden/conformance fixtures.
+
 ## [0.10.0] - 2026-10-19
 
 ### Changed
